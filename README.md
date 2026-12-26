@@ -1,5 +1,7 @@
 # Awesome Agent Skills
 
+English | [Русский](https://github.com/the3rose/awesome-agent-skills-ru)
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
